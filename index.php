@@ -3234,7 +3234,7 @@
 							point o, and I will complete the surface of equidistant sides m.o.n.q, and extend l.a up until p. And by the preceding the supplement a.b.p.q will equal
 							the supplement m.l.h.a, and so too the triangle d.e.f. And because by the <span class="propositio">15th</span> the angle l.a.h is equal to the angle b.a.p
 							and so the angle b.a.p is equal to the angle c, it is evident the surface of equidistant sides described over the given line is to be equal to the given
-							triangle d.e.f, each of whose two angles in positions opposite it, which are a and g, are equal to the given angle c, which was the intent.
+							triangle d.e.f, each of whose two angles in positions opposite it, which are a and q, are equal to the given angle c, which was the intent.
 						</td>
 						<td>
 							Constituo angulum .a.g.k. aequalem angulo .e. et angulum .g.a.k aequalem angulo .f. per <span class="propositio">.23.</span> et quia .g.a. posita fuerat
@@ -15328,6 +15328,291 @@
 							lineas .c.d. et .g. sint trianguli: vel per secundam partem <span class="propositio">.18.</span> cum fuerint quaelibet aliae figurae mutliangulae:
 							aequalitas enim non producitur ex aliqua proportione duplicata vel triplicate vel quotienslibet sumpta nisi ex aequali. erit itaque .c. ad .d. sicut .a.
 							ad .b. quod est propositum.
+						</td>
+					</tr>
+				</tbody>
+				<tbody class="noli">
+					<tr>
+						<td>
+							<h1>Proposition 22</h1>
+						</td>
+						<td>
+							<h1>Propositio .22.</h1>
+						</td>
+					</tr>
+					<tr>
+						<td>[English] <span class="langNav"><span onclick="document.body.classList.add('campanus')">Latin</span></span></td>
+						<td><span class="langNav"><span onclick="document.body.classList.remove('campanus')">English</span></span> [Latin]<span class="bracket">[<span class="ptoggle"
+						onclick="doTheSmash(this)">¶</span>]</span></td>
+					</tr>
+					<tr>
+						<td>
+							<h3>All superficies of equidistant sides that consist about the diameter are similar to the total parallelogram and also to one another.</h3>
+						</td>
+						<td>
+							<h3>Cunctae superficies aequidistantium laterum quae circa diametrum consistunt toti paralellogramo atque sibi invicem sunt similes.</h3>
+						</td>
+					</tr>
+				</tbody>
+				<tbody>
+					<tr>
+						<td>
+							¶&nbsp;Suppose that in the parallelogram b.d, whose diameter is a.c, the superficies of equidistant sides, g.h and f.k, consist about the diameter. I say
+							that they are to be similar to the total parallelogram and to each other. For by the <span class="propositio">second</span> of
+							<span class="liber">this</span>, b.g to g.c and d.h to h.c is as a.e to e.c, therefore, conjunctively b.c to c.g and d.c to c.h is as a.c to c.e, wherefore
+							by the <span class="propositio">11th</span> of <span class="liber">this</span>, b.c to c.g is as d.c to c.h. But it is also as a.b to e.g, since a.b is
+							equal to d.c and e.g, h.c. In the same way, a.d to e.h will be as a.b to e.g, and as d.c to h.c, and so because those parallelograms are equiangular by the
+							definition of similar superficies, g.h is to be similar to b.d.
+						</td>
+						<td>
+							¶&nbsp;Sit ut in paralellogramo .b.d. cuius diameter .a.c. consistant superficies .g.h. et .f.k. aequidistantium laterum. circa diametrum. dico eas esse
+							similes toti paralellogramo et sibi invicem. est enim per <span class="propositio">secundam</span> <span class="liber">huius</span> .b.g. ad .g.c. et .d.h.
+							ad .h.c. sicut .a.e. ad .e.c. ergo coniunctim .b.c. ad .c.g. et .d.c. ad .c.h. sicut .a.c. ad .c.e. quare per <span class="propositio">.11.</span>
+							<span class="liber">huius</span> .b.c. ad .c.g. sicut .d.c. ad .c.h. sed etiam sicut .a.b. ad .e.g. cum .a.b. sit aequalis .d.c. et .e.g.h.c. eodem modo
+							erit .a.d. ad .e.h. sicut .a.b. ad .e.g. et .d.c. ad .h.c quia ergo ista paralellograma sunt aequiangula constat per diffinitonem similium superficiem .g.h.
+							esse simile .b.d.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							And in a similar way f.k is proved to be similar to the same, for this, that b.a to a.k and d.a to a.f is as c.a to a.e by the
+							<span class="propositio">second</span> of <span class="liber">this</span>, and conjunctive proportionality, wherefore by the
+							<span class="propositio">20th</span> of <span class="liber">this</span>, f.k is also similar to g.h, and thus the total is clear.
+						</td>
+						<td>
+							Simili quoque modo probatur .f.k. esse simile eidem. propter hoc quod .b.a. ad .a.k. et .d.a. ad .a.f. est sicut .c.a. ad .a.e. per
+							<span class="propositio">secundam</span> <span class="liber">huius</span> et coniunctam proportionalitatem: quare per <span class="propositio">.20.</span>
+							<span class="liber">huius</span> .f.k. est etiam similem .g.h. sicque patet totum.
+						</td>
+					</tr>
+				</tbody>
+				<tbody class="noli">
+					<tr>
+						<td>
+							<h1>Proposition 23</h1>
+						</td>
+						<td>
+							<h1>Propositio .23.</h1>
+						</td>
+					</tr>
+					<tr>
+						<td>[English] <span class="langNav"><span onclick="document.body.classList.add('campanus')">Latin</span></span></td>
+						<td><span class="langNav"><span onclick="document.body.classList.remove('campanus')">English</span></span> [Latin]<span class="bracket">[<span class="ptoggle"
+						onclick="doTheSmash(this)">¶</span>]</span></td>
+					</tr>
+					<tr>
+						<td>
+							<h3>If, in its own space, a distinct partial parallelogram will be similar to the total parallelogram, and it shall also be alongside of it, then it
+							consists about the diameter of the same.</h3>
+						</td>
+						<td>
+							<h3>Si in suo spacio paralellogramum partiale distinctum toti paralellogramo simile. atque secundum suum illius esse fuerit: circa eiusdem diametrum
+							consistit.</h3>
+						</td>
+					</tr>
+				</tbody>
+				<tbody>
+					<tr>
+						<td>
+							¶&nbsp;Suppose that in parallelogram b.d is the distinct parallelogram f.g, which is similar to it and is to be alongside it by participating with it at
+							angle c. I say that parallelogram f.g consists about the diameter of the parallelogram b.d, and this is the converse of the
+							<span class="propositio">preceding</span>. For I will produce a.e.c that if it were the diameter of the parallelogram b.d, the proposition stands.
+						</td>
+						<td>
+							¶&nbsp;Sit ut in paralellogramo .b.d. sit distinctum paralellogramum .f.g. quod sit sibi simile. et secundam suum esse id est participans cum eo in angulo
+							.c. dico quod paralellogramum .f.g. consistit circa diametrum paralellogrami .b.d. et est haec conversa <span class="propositio">praecedentis</span>.
+							producam enim .a.e.c. quae si fuerit diameter paralellogrami .b.d. constat propositum.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							If, however, a.h.c were the diameter of it, and h.k were drawn equidistant to f.c, and by the <span class="propositio">preceding</span>, parallelogram f.k
+							will be similar to parallelogram b.d, then by a conversion of the definition of similar superficies, the proportion of b.c to k.c is as d.c to f.c. But by
+							the same conversion of said definition, the proportion of b.c to g.c is as d.c to f.c on account that the parallelogram f.g is posited similar to the
+							parallelogram b.d, therefore, by the <span class="propositio">11th</span> of the <span class="liber">fifth</span>, the proportion of b.c to g.c is as b.c to
+							k.c, for each is as d.c to f.c, wherefore by the second part of the <span class="propositio">ninth</span> of the <span class="liber">fifth</span>, g.c is
+							equal to k.c, namely, a part to the total, which is impossible. Therefore, a.e.c will be the diameter of parallelogram b.d, which is the intention.
+						</td>
+						<td>
+							Sin autem sit .a.h.c. diameter eius. et ducatur .h.k. aequidistans .f.c. eritque per <span class="propositio">praemissam</span> paralellogramum .f.k.
+							simile paralellogramo .b.d. ergo per conversionem diffinitionis similium superficierum proportio .b.c. ad .k.c. est sicut .d.c. ad .f.c. sed per eadem
+							conversionem dictae diffinitionis proportio .b.c. ad .g.c. est sicut .d.c. ad .f.c. propter id quod paralellogramum .f.g. positum est simile paralellogramo
+							.b.d. ergo per <span class="propositio">.11.</span> <span class="liber">quinti</span> proportio .b.c. ad .g.c. est sicut .b.c. ad .k.c. utraque enim est
+							sicut .d.c. ad .f.c. quare per secundam partem <span class="propositio">nonae</span> <span class="liber">quinti</span> .g.c. est aequalis .k.c. pars
+							videlicet toti quod est impossibile. Erit igitur .a.e.c. diameter paralellogrami .b.d. quod est propositum.
+						</td>
+					</tr>
+				</tbody>
+				<tbody class="noli">
+					<tr>
+						<td>
+							<h1>Proposition 24</h1>
+						</td>
+						<td>
+							<h1>Propositio .24.</h1>
+						</td>
+					</tr>
+					<tr>
+						<td>[English] <span class="langNav"><span onclick="document.body.classList.add('campanus')">Latin</span></span></td>
+						<td><span class="langNav"><span onclick="document.body.classList.remove('campanus')">English</span></span> [Latin]<span class="bracket">[<span class="ptoggle"
+						onclick="doTheSmash(this)">¶</span>]</span></td>
+					</tr>
+					<tr>
+						<td>
+							<h3>Of all two superficies of equidistant sides of which one angle of one equals one angle of the other, the proportion of the one to the other is that
+							which is produced from the two proportions of their sides containing the two equal angles.</h3>
+						</td>
+						<td>
+							<h3>Omnium duarum superficierum aequidistantium laterum quarum unus angulus unius uni angulo alterius aequalis proportio alterius ad alteram est quae
+							producitur ex duabus proportionibus suorum laterum duos aequos angulos contintentum.</h3>
+						</td>
+					</tr>
+				</tbody>
+				<tbody>
+					<tr>
+						<td>
+							¶&nbsp;Suppose the two superficies of equidistant sides are a.c and e.d, and angle b of one equals angle b of the other. I say that the proportion
+							of one to the other is produced from the proportion of a.b to b.d and c.b to b.e. For I shall dispose these two superficies precisely as I disposed them in
+							the <span class="propositio">13th</span> of <span class="liber">this</span>, by joining the parallelogram c.d to each, and I will arrange it so the
+							proportion of line f to line g is as a.b to b.d, and g to h is as c.b to b.e, for how this is done is stated above in the
+							<span class="propositio">10th</span> of <span class="liber">this</span>, and then by the <span class="propositio">first</span> of
+							<span class="liber">this</span> and the <span class="propositio">11th</span> of the <span class="liber">fifth</span>, a.c to c.d is as f to g, and c.d to
+							d.e is as g to h, wherefore by the <span class="propositio">22nd</span> of the <span class="liber">fifth</span>, a.c to d.e will be in equal proportionality
+							as is f to h, and since f to h is produced from f to g and g to h, as is stated at the end of the exposition of the <span class="definitio">11th</span>
+							definition of the <span class="liber">fifth</span>, it will be so a.c to d.e is produced from the same, thus the intention stands.
+						</td>
+						<td>
+							¶&nbsp;int duae superficies aequidistantium laterum .a.c. et .e.d. sitque angulus .b. unius aequalis angulo .b. alterius. dico quod proportio unius ad
+							alteram producta est ex proportione .a.b. ad .b.d. et .c.b. ad .b.e. disponam enim has duas superficies penitus sicut disposui eas in
+							<span class="propositio">.13.</span> <span class="liber">huius</span>. adiuncto ad utramque paralellogramo .c.d. et ponam ut proportio lineae .f. ad lineam
+							.g. sit sicut .a.b. ad .b.d. et .g. ad .h. sicut .c.b. ad .b.e. qualiter enim hoc fiat. dictum est supra <span class="propositio">.10.</span>
+							<span class="liber">huius</span>: eritque per primam huius et <span class="propositio">.11.</span> <span class="liber">quinti</span>. a.c. ad .c.d. sicut
+							.f. ad .g. et .c.d. ad .d.e. sicut .g. ad .h. quare per <span class="propositio">.22.</span> <span class="liber">quinti</span> erit in aequa
+							proportionalitate .a.c. ad .d.e. sicut .f. ad .h. et quia .f. ad .h. producitur ex .f. ad .g. et .g. ad .h. ut dictum est in fine expositionis
+							<span class="definitio">.11.</span> diffinitionis <span class="liber">quinti</span>. erit ut .a.c. ad .d.e. producatur ex eisdem: quare constat propositum.
+						</td>
+					</tr>
+				</tbody>
+				<tbody class="noli">
+					<tr>
+						<td>
+							<h1>Proposition 25</h1>
+						</td>
+						<td>
+							<h1>Propositio .25.</h1>
+						</td>
+					</tr>
+					<tr>
+						<td>[English] <span class="langNav"><span onclick="document.body.classList.add('campanus')">Latin</span></span></td>
+						<td><span class="langNav"><span onclick="document.body.classList.remove('campanus')">English</span></span> [Latin]<span class="bracket">[<span class="ptoggle"
+						onclick="doTheSmash(this)">¶</span>]</span></td>
+					</tr>
+					<tr>
+						<td>
+							<h3>To designate a superficies similar to one given, and equal to another one proposed.</h3>
+						</td>
+						<td>
+							<h3>Datae superficiei similem alique propositae aequalem designare.</h3>
+						</td>
+					</tr>
+				</tbody>
+				<tbody>
+					<tr>
+						<td>
+							¶&nbsp;Suppose the two rectilinear superficies are the pentagon A and the hexagon B. I want to make one superficies similar to A, and equal to B, and I
+							resolve each of the proposed superficies into triangles, that is, A into triangles c, a, and d, and B into triangles e, b, f, and g, and over the base of
+							superficies A, which is h.k, according to the <span class="propositio">44th</span> doctrine of the <span class="liber">first</span>, I constitute a
+							rectangular superficies of equidistant sides equal to c, which is h.l, and l.m equal to a, and m.n equal to d, so the total superficies of equidistant sides
+							h.n, constituted over the base h.k, equals pentagon A.
+						</td>
+						<td>
+							¶&nbsp;Sint propositae duae superficies rectilineae .A. penthagona .B. exagona. volo facere unam superficiem similem .a. et aequalem .b. utramque
+							propositarum superficierum resolvo in triangulos .A. quidem in triangulos .c.a.d.B. vero in triangulos .e.b.f.g. et super basim superficiei .a. quae sit
+							.h.k. constituo secundum doctrinam <span class="propositio">.44.</span> <span class="liber">primi</span> superficiem aequidistantium laterum rectangulam
+							aequalem .c. quae sit .h.l. et .l.m. aequalem .a. et .m.n. aequalem .d. ut sit tota superficies aequidistantium laterum .h.n. constituta super basim .h.k.
+							aequalis penthagono .a.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							In the same way over the line k.n, which is along the side of this superficies, I constitute another rectangular superficies equal to hexagon B, for I make
+							k.o equal to e, and o.p equal to b, and p.q equal to f, and q.r equal to g, so the total rectangular superficies n.r equals hexagon B, and by the
+							<span class="propositio">9th</span> of <span class="liber">this</span>, I place the line s.t proportionally between line h.k and line k.r, and over it,
+							following the <span class="propositio">19th</span> doctrine of <span class="liber">this</span>, I constitute superficies v similar to superficies A. I say
+							this is what we seek, and is to be equal to superficies B, for since the three lines, h.k, s.t, and k.r, are in continuous proportionality, and the
+							superficies constituted over the first and second, namely A and v, are similar, by the corollary of the <span class="propositio">17th</span> of
+							<span class="liber">this</span>, A to v will be as h.k to k.r, and so by the <span class="propositio">first</span> of <span class="liber">this</span>, as
+							h.n to n.r, and so by the first part of the <span class="propositio">seventh</span> of the <span class="liber">fifth</span>, as A to n.r, and since this, by
+							the second part of the <span class="propositio">same</span>, is as A to B, then by the second part of the <span class="propositio">9th</span> of the
+							<span class="liber">fifth</span>, v is equal to B, which is the intention.
+						</td>
+						<td>
+							Eodem modo super lineam .k.n. quae est secundum latus huius superficiei constituo aliam superficiem rectangulam aequalem exagono .b. quia facio .k.o.
+							aequalem .e. et .o.p. aequalem .b. et .p.q. aequalem .f. et .q.r. aequalem .g. ut sit tota rectangula superficies .n.r. aequalis exagono .b. et pono per
+							<span class="propositio">.9.</span> <span class="liber">huius</span> lineam .s.t. proportionalem inter lineam .h.k. et lineam .k.r. et super eam secundum
+							doctrinam <span class="propositio">.19.</span> <span class="liber">huius</span> constituo superficiem .v. similem superficiei .a. dico ipsam esse quam
+							quaerimus et aequalem superficiei .b. cum enim tres lineae .h.k.s.t. et .k.r. sint continuae proportionales. et super primam et secundam sint constitutae
+							superficies similes videlicet .a. et .v. erit per correlariuum <span class="propositio">.17</span> <span class="liber">huius</span> .a. ad .v. sicut .h.k.
+							ad .k.r. quare per <span class="propositio">primam</span> <span class="liber">huius</span> sicut .h.n. ad .n.r. et ideo per primam partem
+							<span class="propositio">septimae</span> <span class="liber">quinti</span> sicut .a. ad .n.r. et propter hoc per secundam partem
+							<span class="propositio">eiusdem</span> sicut .a. ad .b. itaque per secundam. partem <span class="propositio">.9.</span> <span class="liber">quinti</span>
+							.v. est aequalis .b. quod est propositum.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							¶&nbsp;We are also able to easily prove that from permutative proportionality, for when A is to v as h.n to n.r, permutatively a to h.n will be as v to
+							n.r, and because A is equal to h.n, v will be equal to n.r, wherefore v is also equal to B by this <span class="conceptiones">common knowledge</span>,
+							whatsoever equal to one is the same, and they are equal to one another.
+						</td>
+						<td>
+							¶&nbsp;Quod etiam possumus ex permutata proportionalitate facile probare. quia cum sit .a. ad .v. sicut .h.n. ad .n.r. erit permutatim .a. ad .h.n. sicut
+							.v. ad .n.r. et quia .a. est aequalis .h.n. erit .v. aequalis .n.r. quare .v. est etiam aequalis .b. per hanc
+							 <span class="conceptiones">communem scientiam</span>: quaecunque uni est eidem sunt aequalia inter se sunt aequalia.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							And it is not necessary that the superficies h.l, l.m, and m.n, equal to triangles c, a, and d, are of equidistant sides, or that the superficies k.o, o.p,
+							p.q, and q.r, equal to triangles e, b, f, and h, are rectangular, but that the extrinsic angle of the superficies l.m is equal to the intrinsic angle of
+							superficies l.h, and the extrinsic of m.n to the intrinsic of m.l.
+						</td>
+						<td>
+							Non est autem necessarium ut superficies .h.l.l.m. et .m.n. aequidistantium laterum aequales triangulis .c.a.d. aut superficies .k.o.o.p.p.q. et .q.r.
+							aequales triangulis .e.b.f.g. sint rectangulae. sed ut angulus extrinsecus superficiei .l.m. sit aequalis angulo intrinseco superficiei .l.h. et extrinsecus
+							.m.n. intrinseco .m.l.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							And similarly, that the extrinsic of superficies k.o is equal to the intrinsic of superficies h.n, and the extrinsic of o.p to the intrinsic of k.o, and so
+							on for the rest.
+						</td>
+						<td>
+							Similiter quoque ut extrinsecus superficiei .k.o. sit aequalis intrinseco superficiei .h.n. et extrinsecus .o.p. intrinseco .k.o. sicque de ceteris.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							For when it is thus, each of the lines k.n and its opposite h.m, and likewise h.r and its opposite n.q, will be one line by the last part of the
+							<span class="propositio">29th</span> of the <span class="liber">first</span>, and then by the <span class="propositio">14th</span> of the
+							<span class="liber">same</span>, equally repeated as often as will be necessary according to all the superficies, h.l, l.m, and m.n.
+						</td>
+						<td>
+							Cum enim sic fuerit erit unaquaque linearum .k.n. et sibi opposita .h.m. itemque .h.r. et sibi opposita .n.q. linea una per ultimam partem
+							<span class="propositio">.29.</span> <span class="liber">primi</span>: et per <span class="propositio">.14.</span> <span class="liber">eisudem</span>:
+							quotiens oportuerit aequaliter repetitas: propter id quod omnes superficies .h.l.l.m. et .m.n.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							And likewise, k.o, o.p, p.q, and q.r, are of equidistant sides, and the extrinsic angle of that following is equal to the intrinsic of the preceding,
+							wherefore the two superficies, h.n and n.r, will be of equidistant sides and between equidistant lines and of equal altitudes, and so argue the rest as the
+							prior.
+						</td>
+						<td>
+							Itemque .k.o.o.p.p.q. et .q.r. sunt aequidistantium laterum et angulus extrinsecus cuiusque sequentis est aequalis intrinseco eam praecedentis:
+							quare duae superficies .h.n. et .n.r. erunt aequidistantium laterum et inter lineas aequidistantes et aequalis altitudinis. Cetera ergo argue ut prius:
 						</td>
 					</tr>
 				</tbody>
