@@ -15616,6 +15616,63 @@
 						</td>
 					</tr>
 				</tbody>
+				<tbody class="noli">
+					<tr>
+						<td>
+							<h1>Proposition 26</h1>
+						</td>
+						<td>
+							<h1>Propositio .26.</h1>
+						</td>
+					</tr>
+					<tr>
+						<td>[English] <span class="langNav"><span onclick="document.body.classList.add('campanus')">Latin</span></span></td>
+						<td><span class="langNav"><span onclick="document.body.classList.remove('campanus')">English</span></span> [Latin]<span class="bracket">[<span class="ptoggle"
+						onclick="doTheSmash(this)">¶</span>]</span></td>
+					</tr>
+					<tr>
+						<td>
+							<h3>A parallelogram designated over half of a given line is greater than that parallelogram to which the application of the given line is wanting, similar
+							to the completion of the line and consisting on the diameter over the collocated half.</h3>
+						</td>
+						<td>
+							<h3>Super dimidium datae lineae paralellogramum designatum maius est eo paralellogramo cui datae lineae applicatio deest ad conpletionem lineae simile et
+							super diametrum consistens super dimidium collocati.</h3>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							¶&nbsp;Suppose the given line is a.b, over whose half c.b the parallelogram c.d is constituted, whose diameter is b.e, and the parallelogram a.f is applied
+							to line a.b, one side of which cuts e.c at point g so that the superficies f.b is wanted for the complement of the total line a.b, which is similar to
+							superficies c.d, and consists about the diameter of it. I say that then the parallelogram c.d is greater than parallelogram a.f. For by the 
+							<span class="propositio">first</span> of <span class="liber">this</span>, a.g will equal g.b, and by the <span class="propositio">43rd</span> of the
+							<span class="liber">first</span>, c.f will equal f.d, therefore, by this <span class="conceptiones">common knowledge</span>, that if you add equals to equal,
+							etc, the gnomon consistent with the three parallelograms, which are c.f, f.b, and f.d, will equal the parallelogram a.f, wherefore parallelogram c.d is
+							greater than parallelogram a.f by the parallelogram e.f, which is the intention.
+						</td>
+						<td>
+							¶&nbsp;Sit data linea .a.b. super cuius dimidium .c.b. constituatur paralellogramum .c.d. cuius diameter .b.e. et ad lineam .a.b. applicetur
+							paralellogramum .a.f. cuius unum latus secet .e.c. in puncto .g. ita quod ad complementum totius lineae .a.b. desit superficies .f.b. quae sit similies
+							superficiei .c.d. et consistens circa diametrum eius: dico tunc quod paralellogramum .c.d. est maius paralellogramo .a.f. Est enim per
+							<span class="propositio">primam</span> <span class="liber">huius</span> .a.g. aequale .g.b. et per <span class="propositio">.43.</span>
+							<span class="liber">primi</span> .c.f. aequale .f.d. ergo hanc <span class="conceptiones">communem scientiam</span>: si aequalibus aequalia addas. etc.
+							erit gnomo constans ex tribus paralellogramis quae sunt .c.f.f.b. et .f.d. aequalis paralellogramo .a.f. quare paralellogramum .c.d. est maius
+							paralellogramo .a.f. in paralellogramo .e.f. quod est propositum.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							And it would be the same if superficies a.f were taller than superficies c.d, as you are able to see in the second figure in which, again by the
+							<span class="propositio">first</span> of <span class="liber">this</span>, a.g is equal to g.b, and so with the two supplements of superficies f.b removed
+							from both, parallelogram c.d will exceed parallelogram a.f by parallelogram the f.e.
+						</td>
+						<td>
+							Idem etiam esset si superficies .a.f. fieret altior superficie .c.d. ut videre potes in secunda figura in qua etiam per <span class="propositio">primam</span>
+							<span class="liber">huius</span> .a.g. est aequale .g.b. demptis itaque utrimque duobus supplementis superficiei .f.b. excedet paralellogramum .c.d.
+							paralellogramum .a.f. in paralellogramo .f.e.
+						</td>
+					</tr>
+				</tbody>
 			</table>
 		</div>
 		<!--suppress JSObjectNullOrUndefined -->
