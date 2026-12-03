@@ -15640,15 +15640,17 @@
 							super diametrum consistens super dimidium collocati.</h3>
 						</td>
 					</tr>
+				</tbody>
+				<tbody>
 					<tr>
 						<td>
 							¶&nbsp;Suppose the given line is a.b, over whose half c.b the parallelogram c.d is constituted, whose diameter is b.e, and the parallelogram a.f is applied
 							to line a.b, one side of which cuts e.c at point g so that the superficies f.b is wanted for the complement of the total line a.b, which is similar to
 							superficies c.d, and consists about the diameter of it. I say that then the parallelogram c.d is greater than parallelogram a.f. For by the 
 							<span class="propositio">first</span> of <span class="liber">this</span>, a.g will equal g.b, and by the <span class="propositio">43rd</span> of the
-							<span class="liber">first</span>, c.f will equal f.d, therefore, by this <span class="conceptiones">common knowledge</span>, that if you add equals to equal,
-							etc, the gnomon consistent with the three parallelograms, which are c.f, f.b, and f.d, will equal the parallelogram a.f, wherefore parallelogram c.d is
-							greater than parallelogram a.f by the parallelogram e.f, which is the intention.
+							<span class="liber">first</span>, c.f will equal f.d, therefore, by this <span class="conceptiones">common knowledge</span>, that if you add equals to
+							equal, and so forth, the gnomon consistent with the three parallelograms, which are c.f, f.b, and f.d, will equal the parallelogram a.f, wherefore
+							parallelogram c.d is greater than parallelogram a.f by the parallelogram e.f, which is the intention.
 						</td>
 						<td>
 							¶&nbsp;Sit data linea .a.b. super cuius dimidium .c.b. constituatur paralellogramum .c.d. cuius diameter .b.e. et ad lineam .a.b. applicetur
@@ -15670,6 +15672,217 @@
 							Idem etiam esset si superficies .a.f. fieret altior superficie .c.d. ut videre potes in secunda figura in qua etiam per <span class="propositio">primam</span>
 							<span class="liber">huius</span> .a.g. est aequale .g.b. demptis itaque utrimque duobus supplementis superficiei .f.b. excedet paralellogramum .c.d.
 							paralellogramum .a.f. in paralellogramo .f.e.
+						</td>
+					</tr>
+				</tbody>
+				<tbody class="noli">
+					<tr>
+						<td>
+							<h1>Proposition 27</h1>
+						</td>
+						<td>
+							<h1>Propositio .27.</h1>
+						</td>
+					</tr>
+					<tr>
+						<td>[English] <span class="langNav"><span onclick="document.body.classList.add('campanus')">Latin</span></span></td>
+						<td><span class="langNav"><span onclick="document.body.classList.remove('campanus')">English</span></span> [Latin]<span class="bracket">[<span class="ptoggle"
+						onclick="doTheSmash(this)">¶</span>]</span></td>
+					</tr>
+					<tr>
+						<td>
+							<h3>Given a proposed trilateral superficies, to designate a parallelogram equal to it over an assigned line, to which another proposed superficies similar to
+							a parallelogram is wanted for the completed line, that according to the self-same shall be no greater than the parallelogram collocated over half of the
+							given line.</h3>
+						</td>
+						<td>
+							<h3>Trilatera superficie proposita aequum ei super quemlibet assignatam lineam paralellogramum designare cui desit ad conplendam lineam alii superficiei
+							propositae simile paralellogramum quod secundum eiusdem suum esse paralellogramo super dimidium datae lineae collocato minime maius existat.</h3>
+						</td>
+					</tr>
+				</tbody>
+				<tbody>
+					<tr>
+						<td>
+							¶&nbsp;Suppose the assigned line is a.b, and the proposed triangle c, and the proposed parallelogram d. I want to designate a parallelogram equal to
+							triangle c over line a.b, so that a parallelogram similar to d is wanted for the complement of the line a.b, and thus the condition that triangle c is
+							not greater than the parallelogram similar to d, collocated over half of the line a.b, otherwise one would be laboring toward the impossible by the
+							<span class="propositio">preceding</span>.
+						</td>
+						<td>
+							¶&nbsp;Sit assignata linea .a.b. et propositus triangulus .c. propositumque paralellogramum .d. volo super lineam .a.b. designare paralellogramum aequale
+							triangulo .c. ita quod desit ad complendam lineam .a.b. paralellogramum simile .d. et sit ita conditionatum. quod triangulus .c. non sit maior
+							paralellogramo simili .d. collocato super dimidium lineae .a.b. alioquin ad impossibile laboraretur per <span class="propositio">praemissam</span>.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							I divide, then, the line a.b by equals at point e, and according to the <span class="propositio">19th</span> doctrine of <span class="liber">this</span>,
+							over its half e.b I constitute the parallelogram e.f similar to d, and over the total line a.b I will complete parallelogram b.g, and then because c is not
+							greater than the parallelogram e.f, but equal to it, or less, it is as posited.
+						</td>
+						<td>
+							Divido igitur lineam .a.b. per aequalia in puncto .e. et secundum doctrinam <span class="propositio">.19.</span> <span class="liber">huius</span>. super
+							eius medietatem .e.b. constituo paralellogramum .e.f. simile .d. et complebo super totam lineam .a.b. paralellogramum .b.g. quia igitur .c. non est maior
+							paralellogramo .e.f. sed aequalis ei aut minor sicut positum est.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							If it were equal to it, then it will be the parallelogram e.g as intended by the <span class="propositio">36th</span> of the
+							<span class="liber">first</span>, coadjuted by the first part of the <span class="propositio">9th</span>, and by the definition of similar superficies, and by
+							the <span class="propositio">20th</span> of <span class="liber">this</span>.
+						</td>
+						<td>
+							Si fuerit ei aequalis. erit paralellogramum .e.g: quale intenditur per <span class="propositio">.36.</span> <span class="liber">primi</span> coadinvante
+							primi partem <span class="propositio">.9.</span> et per diffinitionem similium superficierum et <span class="propositio">.20.</span>
+							<span class="liber">huius</span>.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							But if it were less, let it be less on any superficies to which it is equal and made similar to d according to the <span class="propositio">25th</span>
+							doctrine of <span class="liber">this</span>, which is h, and h will be similar to e.f by the <span class="propositio">20th</span> of
+							<span class="liber">this</span>, wherefore, by a conversion of the definition, it is equiangular to it and is of proportional sides. Then I will protract
+							diameter b.k in parallelogram e.f, and resect the sides k.f and e.k from the superficies e.f to the measure of the sides of the superficies h by protracting
+							lines l.m and n.o equidistantly to the sides of superficies e.f, cutting one another at point p, so the superficies k.p is equal and similar to superficies h,
+							and by the <span class="propositio">23rd</span> of <span class="liber">this</span>, point p will be on the diameter k.b, and so by protracting o.n up until
+							a.g, I say the parallelogram a.p is as proposed. 
+						</td>
+						<td>
+							Si autem minor sit minor in superficie aliquam cui aequalis et similis .d. fiat secundum doctrinam <span class="propositio">.25.</span>
+							<span class="liber">huius</span> quae sit .h. eritque .h. similis .e.f. per <span class="propositio">.20.</span> <span class="liber">huius</span>. quare
+							per conversionem diffinitionis aequiangula sibi et proportionalium laterum: protraham igitur in paralellogramo .e.f. diametrum .b.k. et resecabo latera
+							.k.f. et .e.k. superficiei .e.f. ad mensuram laterum superficiei .h. protractis lineis .l.m. et .n.o. aequidistantibus lateribus superficiei .e.f. secantibus
+							se in puncto .p. ut superficies .k.p. sit aequalis et similis superficiei .h. eritque per <span class="propositio">.23.</span>
+							<span class="liber">huius</span> punctum .p. in diametro .k.b. protracta itaque .o.n. usque ad .a.g. dico paralellogramum .a.p. esse qualem proponitur.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							And parallelogram p.b is wanted for the complement of the line a.b, which by the <span class="propositio">22nd</span> and
+							<span class="propositio">20th</span> of this, is similar to parallelogram d.
+						</td>
+						<td>
+							Deest enim sibi ad complementum lineae .a.b. paralellogramum .p.b. quod per <span class="propositio">.22.</span> et <span class="propositio">.20.</span>
+							<span class="liber">huius</span> est simile parallelogramo .d.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							But the parallelogram a.p is itself also equal to triangle c.
+						</td>
+						<td>
+							Sed ipsum etiam paralellogramum .a.p. est aequale triangulo .c.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							For by the <span class="propositio">first</span> of <span class="liber">this</span>, a.n equals n.b, therefore, by the <span class="propositio">43rd</span>
+							of the <span class="liber">first</span>, and by this <span class="conceptiones">common knowledge</span>, that if you add equals to equals, and so forth, the
+							parallelogram a.p is equal to the gnomon n.b.l, and since that gnomon is equal to the triangle c, because parallelogram e.f was posited to be greater than
+							the triangle c on parallelogram h, which is equal to the parallelogram k.p, the intention is evident.
+						</td>
+						<td>
+							Est enim per <span class="propositio">primam</span> <span class="liber">huius</span> .a.n. aequale .n.b. ergo per <span class="propositio">.43.</span>
+							<span class="liber">primi</span>: et hanc <span class="conceptiones">communem scientiam</span>: si aequalibus aequalia addas. etc. paralellogramum .a.p.
+							est aequale gnomoni .n.b.l. et quia iste gnomo est aequalis triangulo .c. propter id quod paralellogramum .e.f. positum fuit esse maius triangulo .c. in
+							paralellogramo .h. quod est aequale parallelogramo .k.p. patet propositum.
+						</td>
+					</tr>
+				</tbody>
+				<tbody class="noli">
+					<tr>
+						<td>
+							<h1>Proposition 28</h1>
+						</td>
+						<td>
+							<h1>Propositio .28.</h1>
+						</td>
+					</tr>
+					<tr>
+						<td>[English] <span class="langNav"><span onclick="document.body.classList.add('campanus')">Latin</span></span></td>
+						<td><span class="langNav"><span onclick="document.body.classList.remove('campanus')">English</span></span> [Latin]<span class="bracket">[<span class="ptoggle"
+						onclick="doTheSmash(this)">¶</span>]</span></td>
+					</tr>
+					<tr>
+						<td>
+							<h3>To constitute a parallelogram over a given line equal to a given trilateral superficies, which exceeds the completion of the given line by a superficies
+							of equidistant sides similar to a given superficies of equidistant sides.</h3>
+						</td>
+						<td>
+							<h3>Super datam lineam datae superficiei trilaterae aequum paralellogramum constituere. quod addat super conpletionem datae lineae superficiem
+							aequidistantium laterum datae superficiei aequidistantium laterum similem.</h3>
+						</td>
+					</tr>
+				</tbody>
+				<tbody>
+					<tr>
+						<td>
+							¶&nbsp;Suppose as <span class="propositio">priorly</span> the given line is a.b, and the given triangle c, and the given parallelogram d. I want to
+							constitute a parallelogram over the line a.b equal to triangle c, which exceeds the total line a.b by a parallelogram similar to d. I divide the line a.b
+							by equals at point e, and over its half e.b I make e.f similar to d, according to what the <span class="propositio">19th</span> of
+							<span class="liber">this</span> teaches. And following the <span class="propositio">25th</span> doctrine of <span class="liber">this</span>, I make k.l,
+							whose diameter is g.h, similar to d and equal to the two superficies e.f and c, and by the <span class="propositio">20th</span> of
+							<span class="liber">this</span>, k.l will be similar to e.f, thus, in placing superficies k.l over superficies e.f so that both communicate at angle g,
+							by the <span class="propositio">23rd</span> of <span class="liber">this</span> the superficies e.f will consist around the diameter of superficies k.l,
+							and so point b is on the diameter g.h, and thus I complete the parallelogram a.b I say that to be as proposed, which is composed by protracting line f.b up
+							until m and line e.b up until n.
+						</td>
+						<td>
+							¶&nbsp;Sit ut <span class="propositio">prius</span> data linea .a.b. et datus triangulus .c. datumque paralellogramum .d. volo super lineam .a.b.
+							constituere paralellogramum aequale triangulo .c. quod addat super totam lineam .a.b. paralellogramum simile .d. divido lineam .a.b. per aequalia in puncto
+							.e. et super eius medietatem .e.b. facio .e.f. similem .d. secundum quod docet <span class="propositio">.19.</span> <span class="liber">huius</span>. et
+							secundum doctrinam <span class="propositio">.25.</span> <span class="liber">huius</span>. facio .k.l. cuius diametrum .g.h. similem .d. et aequalem duabus
+							superficiebus .e.f. et .c. eritque per <span class="propositio">.20.</span> <span class="liber">huius</span> .k.l. similis .e.f. super posita igitur
+							superficie .k.l. superficiei .e.f. ita quod ambae communicent in angulo .g. erit per <span class="propositio">.23.</span> <span class="liber">huius</span>
+							superficies .e.f. constitens circa diametrum superficiei .k.l. quare punctum .b. est in diametro .g.h. conplebo igitur paralellogramum .a.b. quod dico esse
+							quale proponitur. quod constat protractis linea .f.b. usque ad .m. et linea .e.b. usque ad .n.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							For by the first part of <span class="propositio">this</span>, a.k is equal to k.b, and so by the <span class="propositio">43rd</span> of the
+							<span class="liber">first</span> it is also equal to n.f, therefore, I add e.h to each, and by <span class="conceptiones">common knowledge</span> a.h equals
+							the gnomon e.h.f. But that gnomon is equal to triangle c, since the paralellogram k.l was posited equal to the two superficies c and e.f, therefore,
+							parallelogram a.h is equal to c and exceeds the completion of line a.b by the parallelogram m.n, that by the <span class="propositio">22nd</span> and
+							<span class="propositio">20th</span> of <span class="liber">this</span>, is similar to the parallelogram d, wherefore that which we want is established to
+							be perfected.
+						</td>
+						<td>
+							Est enim per primam partem <span class="propositio">huius</span> .a.k. aequale .k.b. et ideo per <span class="propositio">.43.</span>
+							<span class="liber">primi</span> est etiam aequale .n.f. addito ergo utrique .e.h. eritque per <span class="conceptiones">communem scientiam</span> .a.h.
+							aequale gnomoni .e.h.f. sed iste gnomo est aequalis triangulo .c. quia paralellogramum .k.l. positum fuit aequale duabus superficiebus .c. et .e.f. ergo
+							paralellogramum .a.h. est aequale .c. et addit ad complementum lineae .a.b. paralellogramum .m.n. quod per <span class="propositio">.22.</span> et
+							<span class="propositio">.20.</span> <span class="liber">huius</span> est simile parallelogramo .d. quare constat perfectum esse quod volumus.
+						</td>
+					</tr>
+					<tr>
+						<td class="additio">
+							And we are able to join a parallelogram to a given line equal not only to a proposed trilateral superficies, but also to any proposed rectilinear figure
+							whatsoever to which a superficies similar to a proposed superficies of equidistant sides is wanted for the completed given line, as the
+							<span class="propositio">preceding</span> demonstrates (given the condition of it is observed not laboring toward the impossible by the preceding anterior)
+							or that it adds a superficies of equidistant sides similar to a proposed superficies to the completed line, as proposed by the present conclusion. For we
+							shall resolve the proposed superficies, to which an equal parallelogram must be adjoined to the given line so that a parallelogram similar to a given
+							parallelogram is either diminished or added to the completion of a line, into triangles, and by those means we describe a superficies of equidistant sides
+							equal to the total of the proposed superficies, and if you want to know how this is done, inquire after the <span class="propositio">25th</span> of
+							<span class="liber">this</span>. From here we shall constitute a triangle of equal altitude twice over its base that, if you examine diligently the
+							<span class="propositio">44th</span> of the <span class="liber">first</span>, you will find to be equal to the parallelogram designated priorly, and so to
+							the proposed superficies, therefore, if you should adjoin a parallelogram equal to this triangle to the given line, which either diminishes the completion
+							of the line or adds to it that the parallelogram shall be similar to the given parallelogram according to what this and the preceding demonstrate, then do
+							not doubt you have perfected that which was the intention.
+						</td>
+						<td class="additio">
+							Possumus autem ad lineam datam adiungere paralellogramum aequale non solum trilaterae superficiei positae. sed et cuilibet rectilineae figurae propositae
+							quaecunque ipsa fuerit cui desit ad conplendam lineam datam superficies similis superficiei aequidistantium laterum propositae: sicut docet
+							<span class="propositio">praemissa</span> observata conditione eius ne laboretur ad impossibile per ante praemissam. vel quod addat ad conplendam lineam
+							superficiem aequidistantium laterum similem superficiei propositae: sicut proponit conclusio praesens. propositam enim superficiem cui aequale paralellogramum
+							debet ad lineam datam adiungi. quod addat aut diminuat ad completionem lineae paralellogramum simile paralellogramo dato: resolvemus in tringulos. et ipsis
+							mediantibus describemus superficiem aequidistantium laterum totali superficiei propositae aequalem. hoc autem qualiter fiat: et si scire volueris. require
+							<span class="propositio">.25.</span> <span class="liber">huius</span>. dehinc super duplum basis eius aequalis altitudinis truiangulum constituemus quem si
+							<span class="propositio">.44.</span> <span class="liber">primi</span> diligenter inspexeris paralellogramo prius designato invenies esse aequalem: quare et
+							superficiei propositae: huic ergo triangulo si aequale paralellogramum ad lineam datam adiunxeris quod addat ad complentum lineae aut minuat paralellogramum
+							simile paralellogramo dato secundum quod docet hic et praemissa: quod propositum erat te perfeciffe non dubites.
 						</td>
 					</tr>
 				</tbody>
