@@ -13925,7 +13925,7 @@
 					<tr>
 						<td>
 							¶&nbsp;A line is said to be divided according to a proportion having a <span class="definitio">medium and two extremes</span> when the proportion of the
-							total to its greater section is the same of what is the greater to the lesser.
+							total to its greater section is the same as what the greater is to the lesser.
 						</td>
 						<td>
 							¶&nbsp;Linea dicitur dividi secundum proportionem habentem <span class="definitio">medium et duo extreme</span> quando eadem est proporito totius ad maiorem
@@ -15883,6 +15883,74 @@
 							<span class="propositio">.44.</span> <span class="liber">primi</span> diligenter inspexeris paralellogramo prius designato invenies esse aequalem: quare et
 							superficiei propositae: huic ergo triangulo si aequale paralellogramum ad lineam datam adiunxeris quod addat ad complentum lineae aut minuat paralellogramum
 							simile paralellogramo dato secundum quod docet hic et praemissa: quod propositum erat te perfeciffe non dubites.
+						</td>
+					</tr>
+				</tbody>
+				<tbody class="noli">
+					<tr>
+						<td>
+							<h1>Proposition 29</h1>
+						</td>
+						<td>
+							<h1>Propositio .29.</h1>
+						</td>
+					</tr>
+					<tr>
+						<td>[English] <span class="langNav"><span onclick="document.body.classList.add('campanus')">Latin</span></span></td>
+						<td><span class="langNav"><span onclick="document.body.classList.remove('campanus')">English</span></span> [Latin]<span class="bracket">[<span class="ptoggle"
+						onclick="doTheSmash(this)">¶</span>]</span></td>
+					</tr>
+					<tr>
+						<td>
+							<h3>To cut any proposed line according to a proportion having a medium and two extremes.</h3>
+						</td>
+						<td>
+							<h3>Quamlibet lineam propositam secundum proportionem habentem medium. duoque extrema secare.</h3>
+						</td>
+					</tr>
+				</tbody>
+				<tbody>
+					<tr>
+						<td>
+							¶&nbsp;Suppose the proposed line is a.b, which I want to divide according to a proportion having a medium and two extremes, from which I describe quadrate
+							b.c, and to its side a.c I adjoin parallelogram c.d equal to quadrate b.c according to what the <span class="propositio">preceding</span> demonstrates,
+							which adds parallelogram a.d to the compliment of the line a.c, which is similar to b.c, and let the side of parallelogram c.d that is equidistant to a.c
+							be d.e, and it shall cut the line a.b at point f. I say line a.b is to be divided at point f as proposed, for a.d is a quadrate for that it is similar to
+							b.c, thus a.f is equal to f.d, but f.e is also equal to a.b for that it is equal to a.c by the <span class="propositio">34th</span> of the
+							<span class="liber">first</span>. And because c.d equals b.c, when removing c.f from each, a.d will equal e.b, and angle f of one will equal angle f of the
+							other, thus, by the <span class="propositio">13th</span> of <span class="liber">this</span> they are mutekesia, and so e.f to f.d is as a.f to f.b, and
+							that e.f is equal to a.b, and f.d to a.f, a.b to a.f will be as a.f to f.b, therefore by definition it is divided as proposed.
+						</td>
+						<td>
+							¶&nbsp;Sit proposita linea .a.b. quam volo dividere secundum proportionem habentem medium et duo extrema ex ipsa describo quadratum .b.c. et ad eius latus
+							.a.c. adiungo secundum quod docet <span class="propositio">praemissa</span> paralellogramum .c.d. aequale quadrato .b.c. quod addat ad complementum lineae
+							.a.c. parallelogramum .a.d. quod sit simile .b.c. sitque latus paralellogrami .c.d. quod aequidistat .a.c.d.e. et secet lineam .a.b. in puncto .f. dico
+							lineam .a.b. esse divisam in puncto .f. sicut proponitur: est enim .a.d. quadratum propter id quod est simile .b.c. quare .a.f. est aequale .f.d. sed et
+							.f.e. est aequalis .a.b. propter id quod est aequalis .a.c. per <span class="propositio">.34.</span> <span class="liber">primi</span>: et quia .c.d.
+							aequale .b.c. dempto utrumque [sic] .c.f. erit .a.d. aequale .e.b. et angulus .f. unius angulo .f. alterius. ergo per <span class="propositio">.13.</span>
+							<span class="liber">huius</span> latera sunt mutekesia: ergo .e.f. ad .f.d. sicut .a.f. ad .f.b. et quia .e.f. est aequalis .a.b. et .f.d.a.f. erit .a.b.
+							ad .a.f. sicut .a.f. ad .f.b. ergo per diffinitionem est divisa ut proponitur.
+						</td>
+					</tr>
+					<tr>
+						<td>
+							The same may also be demonstrated from the <span class="propositio">11th</span> of the <span class="liber">second</span>, for a.b is divided at point f
+							according to what the <span class="propositio">11th</span> of the <span class="liber">second</span> dictates, and e.b is that contained beneath the total
+							of a.b by its part f.b, so that f.e is equal to a.b, and a.d is the quadrate of a.f, and so by the aforesaid <span class="propositio">11th</span> of the
+							<span class="liber">second</span>, e.b is equal to a.d, for it stands to argue as prior, either by the <span class="propositio">13th</span> of
+							<span class="liber">this</span> or as follows, that when a.b is divided at point f according to what the <span class="propositio">11th</span> of the
+							<span class="liber">second</span> states, that which is from a.b the first according to f.b the third is equal to the quadrate of a.f the second, therefore,
+							by the second part of the <span class="propositio">16th</span> of <span class="liber">this</span>, the proportion of a.b the first to a.f the second is as
+							a.f the second to f.b the third, and so by definition a.b is divided as proposed.
+						</td>
+						<td>
+							Idem etiam potest demonstrari ex <span class="propositio">.11.</span> <span class="liber">secundi</span>: dividatur enim .a.b. in puncto .f. secundum quod
+							docet <span class="propositio">.11.</span> <span class="liber">secundi</span>: sitque .e.b. quod continetur sub tota .a.b. et eius parte .f.b. ita quod
+							.f.e. sit aequalis .a.b. et .a.d. sit quadratum .a.f. est itaque per praedictam <span class="propositio">.11.</span> <span class="liber">secundi</span>
+							.e.b. aequale .a.d. quod restat arguere ut prius: per <span class="propositio">.13.</span> <span class="liber">huius</span>. vel sic cum .a.b. sit divisa
+							in puncto .f. secundum quod docet <span class="propositio">.11.</span> <span class="liber">secundi</span>. quod sit ex .a.b. prima in .f.b. tertiam est
+							aequale quadrato .a.f. secundae. ergo per secundam partem <span class="propositio">.16.</span> <span class="liber">huius</span> proportio .a.b. primae ad
+							.a.f. secunda est sicut .a.f. secundam ad .f.b. tertiam per diffinitionem itaque divisa est .a.b. ut proponitur.
 						</td>
 					</tr>
 				</tbody>
